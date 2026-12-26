@@ -38,6 +38,7 @@ written in Spanish; this map and the other guides are in English.
 | `gen_ui.py` | Generates the new pixel-art interface graphics in `assets/ui/`. |
 | `gen_lines.py` | Generates `src/game/lines.h`. |
 | `gen_3ds_meta.py` | Generates the HOME Menu icon, banner and banner sound in `assets/3ds/`. |
+| `test_script.c` | Checks the shared input driver without game files. |
 | `build_3ds.sh` | Builds the 3DS `.elf`, `.3dsx` and `.cia` without make (works in paths with spaces). |
 | `swfinfo.py` | Prints the timeline of any SWF symbol. A debugging aid. |
 | `azahar_run.py` | Runs a scripted test in Azahar with an isolated profile and collects screenshots. |

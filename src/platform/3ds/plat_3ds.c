@@ -42,20 +42,18 @@ bool plat_init(const char *title) {
     freopen("sdmc:/3ds/mutiny/log.txt", "w", stderr);
     setvbuf(stderr, NULL, _IONBF, 0);
     // Pruebas: sdmc:/3ds/mutiny/test.txt con el mismo guion que MUT_INPUT en Mac
-    size_t n = 0;
-    void *t = NULL;
     FILE *tf = fopen("sdmc:/3ds/mutiny/test.txt", "rb");
     if (tf) {
-        fseek(tf, 0, SEEK_END);
-        n = (size_t)ftell(tf);
-        fseek(tf, 0, SEEK_SET);
-        t = calloc(1, n + 1);
-        fread(t, 1, n, tf);
+        long n = fseek(tf, 0, SEEK_END) == 0 ? ftell(tf) : -1;
+        char *text = n > 0 && fseek(tf, 0, SEEK_SET) == 0 ? malloc((size_t)n + 1) : NULL;
+        if (text && fread(text, 1, (size_t)n, tf) == (size_t)n) {
+            text[n] = 0;
+            script_load(text);
+            mkdir("sdmc:/3ds/mutiny/shots", 0777);
+            fprintf(stderr, "[3ds] guion de prueba cargado (%ld bytes)\n", n);
+        }
         fclose(tf);
-        script_load(t);
-        free(t);
-        mkdir("sdmc:/3ds/mutiny/shots", 0777);
-        fprintf(stderr, "[3ds] guion de prueba cargado (%u bytes)\n", (unsigned)n);
+        free(text);
     }
     osSetSpeedupEnable(true);  // New 3DS: 804 MHz
     return true;

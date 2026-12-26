@@ -60,6 +60,14 @@ Q / E = L / R, Return = START, Tab = SELECT. Game controllers are supported thro
 
 ## 4. Test
 
+You can check the input driver without extracting the game.
+
+```sh
+mkdir -p build
+cc -std=gnu11 -Isrc tools/test_script.c src/platform/script.c -lz -o build/test_script
+build/test_script
+```
+
 The macOS build accepts environment variables for hands-free tests:
 
 | Variable | Effect |

@@ -77,14 +77,10 @@ This is an unofficial fan port. It is not affiliated with or endorsed by Nitrome
 **Stable: [v1.0](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0).** Requires a
 Nintendo 3DS family console with custom firmware (Luma3DS).
 
-1. Install the CIA with FBI. Scan the QR code from the
-   [release page](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0) with
-   **Remote Install → Scan QR Code**, or copy the file to your SD card.
-2. Or copy the 3DSX to `sdmc:/3ds/` and start it from the Homebrew Launcher.
-3. Start **Mutiny** from the HOME Menu. Progress and settings are saved to
-   `sdmc:/3ds/mutiny/mutiny.sav`.
+- **CIA** — Install the file from your SD card with FBI, or choose **Remote Install → Scan QR Code** and scan the QR on the [release page](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0). Start **Mutiny** from the HOME Menu.
+- **3DSX** — Copy the file to `sdmc:/3ds/` and start it from the Homebrew Launcher.
 
-The application is self-contained: it needs no other files.
+Both builds save progress and settings to `sdmc:/3ds/mutiny/mutiny.sav`.
 
 ### Audio
 
