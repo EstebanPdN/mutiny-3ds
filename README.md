@@ -1,6 +1,18 @@
 <h1 align="center">Mutiny 3DS</h1>
 
 <p align="center">
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/mutiny-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="#download-and-installation"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fmutiny-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/mutiny-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/mutiny-3ds?color=7559A2&amp;label=issues" alt="Open issues" height="22"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/mutiny-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
+</p>
+
+<p align="center">
+  <img width="1200" alt="Mutiny running on Nintendo 3DS, with gameplay on the top screen and the weapon inventory on the touch screen" src="docs/images/showcase-rounded.webp" />
+</p>
+
+<p align="center">
   <strong>Pirates, cannons and a very angry seagull.</strong><br>
   Nitrome's turn-based pirate artillery game, rebuilt natively for two Nintendo 3DS screens.
 </p>
@@ -14,19 +26,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0"><img src="docs/badges/version.svg" alt="Stable release: v1.0" height="22"></a>
-  <a href="#download-and-installation"><img src="docs/badges/platform.svg" alt="Nintendo 3DS" height="22"></a>
-  <a href="docs/legal/THIRD-PARTY-LICENSES.md"><img src="docs/badges/license.svg" alt="Component-specific licenses" height="22"></a>
-</p>
-
-<p align="center">
-  <img width="1200" alt="Mutiny running on Nintendo 3DS, with gameplay on the top screen and the weapon inventory on the touch screen" src="docs/images/showcase-rounded.webp" />
-</p>
-
-<p align="center">
-  <a href="https://estebanpdn.github.io/"><img src="docs/images/website.svg" alt="Visit Esteban’s Forge" width="142" height="46"></a>
-  <a href="https://discord.com/servers/esteban-s-forge-1533248895663210506"><img src="docs/images/discord-official.svg" alt="Join our Discord community" width="166" height="46"></a>
-  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support EstebanPdN on Patreon" width="216" height="46"></a>
+  <a href="https://estebanpdn.github.io/"><img src="docs/images/website.svg" alt="Website" width="142" height="46"></a>
+  <a href="https://estebanpdn.github.io/discord"><img src="docs/images/discord-official.svg" alt="Join Discord" width="166" height="46"></a>
+  <a href="https://www.youtube.com/@EstebansForge"><img src="https://raw.githubusercontent.com/EstebanPdN/CitroGX/1954162cdf331aaa0b5793b4b95fcc43497b8c1d/docs/images/youtube.svg" alt="YouTube" width="142" height="46"></a>
+  <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
 Native Nintendo 3DS port of [*Mutiny*](https://www.nitrome.com/), the 2008 Flash game by
@@ -69,12 +72,16 @@ This is an unofficial fan port. It is not affiliated with or endorsed by Nitrome
 
 ## Download and installation
 
-<p>
+<p align="center">
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0"><strong>Stable v1.0</strong></a> · <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/latest">Latest stable release</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.cia"><img src="docs/images/download-cia.svg" alt="Download Mutiny 3DS CIA" width="210" height="46"></a>
   <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.3dsx"><img src="docs/images/download-3dsx.svg" alt="Download Homebrew Launcher 3DSX" width="210" height="46"></a>
 </p>
 
-**Stable: [v1.0](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0).** Requires a
+Requires a
 Nintendo 3DS family console with custom firmware (Luma3DS).
 
 - **CIA** — Install the file from your SD card with FBI, or choose **Remote Install → Scan QR Code** and scan the QR on the [release page](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0). Start **Mutiny** from the HOME Menu.
