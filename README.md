@@ -156,6 +156,10 @@ Tools and libraries:
 
 See [THIRD-PARTY-LICENSES](docs/legal/THIRD-PARTY-LICENSES.md) for licenses and notices.
 
+## Use of AI
+
+Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
+
 ## License and legal notice
 
 The original port source code is distributed under **GNU GPL v3.0 or later**. See [LICENSE](LICENSE).
