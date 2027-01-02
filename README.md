@@ -1,10 +1,10 @@
 <h1 align="center">Mutiny 3DS</h1>
 
 <p align="center">
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases"><img src="https://img.shields.io/github/v/release/EstebanPdN/mutiny-3ds?include_prereleases&amp;sort=date&amp;display_name=tag&amp;label=release&amp;color=207451" alt="Newest release including prereleases" height="22"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Festebanpdn.github.io%2Fdata%2Fport-downloads.json&amp;query=%24.mutiny.versions%5B0%5D.tag&amp;label=release&amp;color=207451&amp;cacheSeconds=3600" alt="Latest release including prereleases" height="22"></a>
   <a href="#download-and-installation"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Festebanpdn.github.io%2Fforge-store.html&amp;query=%28%2F%2F%2A%5B%40data-store-repo%3D%27EstebanPdN%2Fmutiny-3ds%27%5D%2F%2F%2A%5B%40class%3D%27store-chip+is-console%27%5D%29%5B1%5D&amp;label=platform&amp;color=466982" alt="3DS compatibility in the Forge catalog" height="22"></a>
   <a href="https://github.com/EstebanPdN/mutiny-3ds/releases"><img src="https://img.shields.io/github/downloads/EstebanPdN/mutiny-3ds/total?label=downloads&amp;color=29698A" alt="Downloads of all GitHub release assets, including checksums and QR codes" height="22"></a>
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/mutiny-3ds?color=7559A2&amp;label=issues" alt="Open issues" height="22"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/issues"><img src="https://img.shields.io/github/issues/EstebanPdN/mutiny-3ds?label=issues&amp;color=7559A2" alt="Open issues" height="22"></a>
   <a href="https://github.com/EstebanPdN/mutiny-3ds"><img src="https://img.shields.io/github/stars/EstebanPdN/mutiny-3ds?style=flat&amp;color=a56c19&amp;label=stars" alt="GitHub stars" height="22"></a>
 </p>
 
@@ -13,16 +13,16 @@
 </p>
 
 <p align="center">
-  <strong>Pirates, cannons and a very angry seagull.</strong><br>
-  Nitrome's turn-based pirate artillery game, rebuilt natively for two Nintendo 3DS screens.
+  <strong>A two-screen port of Nitrome’s <em>Mutiny</em> for Old and New Nintendo 3DS.</strong>
 </p>
 
 <p align="center">
   <a href="#download-and-installation">Download</a> ·
   <a href="#features">Features</a> ·
-  <a href="#documentation">Documentation</a> ·
-  <a href="docs/CONTRIBUTING.md">Contribute</a> ·
-  <a href="#credits">Credits</a>
+  <a href="#controls">Controls</a> ·
+  <a href="#building">Build guide</a> ·
+  <a href="#credits">Credits</a> ·
+  <a href="#community-and-bug-reports">Bug reports</a>
 </p>
 
 <p align="center">
@@ -32,72 +32,31 @@
   <a href="https://www.patreon.com/c/EstebanPdN"><img src="docs/images/patreon.svg" alt="Support on Patreon" width="216" height="46"></a>
 </p>
 
-Native Nintendo 3DS port of [*Mutiny*](https://www.nitrome.com/), the 2008 Flash game by
-**Nitrome**. The original ActionScript 2 game logic was rewritten in C, and the Flash
-animations play back through a small MovieClip runtime written for this port. The top screen
-shows the game. The bottom screen is a new touch interface drawn in pixel art.
+<p align="center">This project was developed with the help of <a href="https://openai.com/codex/">OpenAI Codex</a> and <a href="https://claude.com/product/claude-code">Claude Code</a>.</p>
 
-This project was developed with the help of [Claude Code](https://claude.com/product/claude-code). Learn more about the development process [here](AI_DEVELOPMENT.md).
-
-*Mutiny* and all of its artwork, animation, music, sound, text and level design are © Nitrome.
-This is an unofficial fan port. It is not affiliated with or endorsed by Nitrome.
+<a id="feature-details"></a>
 
 ## Features
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>Made for two screens</strong><br>The game on top. Team health, a live minimap and the turn's controls on the touch screen below.</td>
-    <td width="50%" valign="top"><strong>The whole game</strong><br>All 15 story levels, all 18 two-player battle maps and all 15 weapons, from cherry bombs to the tidal wave.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>Throw with the stylus</strong><br>Touch, pull back and let go. Slide across pirates and weapons to preview them, and drag the minimap to look around.</td>
-    <td width="50%" valign="top"><strong>Faithful to the original</strong><br>Original animations, masks, sounds and music at the game's own 25 frames per second, drawn pixel-perfect.</td>
-  </tr>
-</table>
+Choose a pirate and a weapon on the touch screen. Pull back with the stylus and let go to throw.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/EstebanPdN/estebanpdn.github.io/8a0bf8b0bfa7a591c1e2abbf6f262931583fd488/public/assets/captures/mutiny/aim.webp" alt="Aiming a throw in Mutiny with the team and weapon controls below" width="720">
+</p>
+
+- Play the 15 story levels against the computer or share one console for two-player battles on 18 maps.
+- Use all 15 weapons, steer the parachute bomb and drag the minimap to look around.
+- Press **START + SELECT** to start a test match with five of each weapon per pirate.
 
 <p align="center">
   <img width="290" alt="Level complete window on the top screen with next level and back to menu buttons below" src="docs/images/screens/result.png" />
   <img width="290" alt="A seagull flying over the level with the poop button on the touch screen" src="docs/images/screens/poop.png" />
 </p>
 
-### Feature details
+<a id="controls"></a>
 
-* **Story mode** against the computer, with the original dialogue, scores, etc.
-* **Two players** on one console, taking turns on 18 battle maps. Treasure chests in two-player
-  games hold 1 to 5 different random weapons, with 1 to 10 of each.
-* **Bottom-screen interface**: choose a pirate, pick a weapon, aim, place crates, barrels and
-  anchors on the minimap, steer the parachute bomb, fire the cannon or send the tidal wave.
-* **Test match**: press **START + SELECT** together, in a menu or during a game, to start a
-  two-player battle where every pirate carries 5 of every weapon.
-
-## Download and installation
-
-<p align="center">
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0"><strong>Stable v1.0</strong></a> · <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/latest">Latest stable release</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.cia"><img src="docs/images/download-cia.svg" alt="Download Mutiny 3DS CIA" width="210" height="46"></a>
-  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.3dsx"><img src="docs/images/download-3dsx.svg" alt="Download Homebrew Launcher 3DSX" width="210" height="46"></a>
-</p>
-
-Requires a
-Nintendo 3DS family console with custom firmware (Luma3DS).
-
-- **CIA** — Install the file from your SD card with FBI, or choose **Remote Install → Scan QR Code** and scan the QR on the [release page](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0). Start **Mutiny** from the HOME Menu.
-- **3DSX** — Copy the file to `sdmc:/3ds/` and start it from the Homebrew Launcher.
-
-Both builds save progress and settings to `sdmc:/3ds/mutiny/mutiny.sav`.
-
-### Audio
-
-Audio requires a dumped DSP firmware. If you hear no sound, open the Luma3DS Rosalina menu and use:
-
-```text
-Miscellaneous options > Dump DSP firmware
-```
-
-## Controls
+<details>
+<summary>Controls</summary>
 
 | Input | Action |
 | --- | --- |
@@ -110,18 +69,42 @@ Miscellaneous options > Dump DSP firmware
 | START | Pause. |
 | START + SELECT | Start the all-weapons test match. |
 
-## Documentation
+</details>
 
-| Guide | Purpose |
-| --- | --- |
-| [Architecture](docs/ARCHITECTURE.md) | How the port is built: data pipeline, MovieClip runtime, game logic and platforms. |
-| [Source map](docs/SOURCE-MAP.md) | What every source file and tool does. |
-| [Development](docs/DEVELOPMENT.md) | Extract the game data, build for macOS and 3DS, and run scripted tests. |
-| [Contributing](docs/CONTRIBUTING.md) | How to report bugs and propose changes. |
-| [Changelog](CHANGELOG.md) | Changes in each release. |
+<a id="installation"></a>
+<a id="releases"></a>
 
-<details>
-<summary><strong>Build from source</strong></summary>
+## Download and installation
+
+<p align="center">
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0"><strong>v1.0 files and release notes</strong></a> · <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/latest">Latest stable release</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.cia"><img src="docs/images/download-cia.svg" alt="Download Mutiny 3DS CIA" width="210" height="46"></a>
+  <a href="https://github.com/EstebanPdN/mutiny-3ds/releases/download/v1.0/mutiny-3ds-v1.0.3dsx"><img src="docs/images/download-3dsx.svg" alt="Download Homebrew Launcher 3DSX" width="210" height="46"></a>
+</p>
+
+Use a Nintendo 3DS family console with custom firmware (Luma3DS).
+
+- **CIA** — Install the file from your SD card with FBI, or choose **Remote Install → Scan QR Code** and scan the QR on the [release page](https://github.com/EstebanPdN/mutiny-3ds/releases/tag/v1.0). Start **Mutiny** from the HOME Menu.
+- **3DSX** — Copy the file to `sdmc:/3ds/` and start it from the Homebrew Launcher.
+
+Both builds save progress and settings to `sdmc:/3ds/mutiny/mutiny.sav`.
+
+**Audio**
+
+Audio requires a dumped DSP firmware. If you hear no sound, open the Luma3DS Rosalina menu and use:
+
+```text
+Miscellaneous options > Dump DSP firmware
+```
+
+## Graphics
+
+I rewrote the Flash game logic in C. A small [MovieClip player](docs/ARCHITECTURE.md) draws the original animations at 25 frames per second. The lower screen uses a touch interface drawn for this port.
+
+## Building
 
 You need your own copy of `Mutiny.swf`. The repository contains no Nitrome content: the build
 extracts and converts it locally. You also need devkitPro (devkitARM, libctru, citro2d,
@@ -138,7 +121,36 @@ tools/build_3ds.sh          # build/3ds/mutiny.3dsx and mutiny.cia
 
 See the [development guide](docs/DEVELOPMENT.md) for the full setup.
 
+<a id="documentation"></a>
+
+<details>
+<summary>Documentation and guides</summary>
+
+| Guide | Purpose |
+| --- | --- |
+| [Architecture](docs/ARCHITECTURE.md) | How the port is built: data pipeline, MovieClip runtime, game logic and platforms. |
+| [Source map](docs/SOURCE-MAP.md) | What every source file and tool does. |
+| [Development](docs/DEVELOPMENT.md) | Extract the game data, build for macOS and 3DS, and run scripted tests. |
+| [Contributing](docs/CONTRIBUTING.md) | How to report bugs and propose changes. |
+| [Changelog](CHANGELOG.md) | Changes in each release. |
+
 </details>
+
+[How I developed this project](AI_DEVELOPMENT.md)
+
+<a id="license-and-legal-notice"></a>
+
+## License
+
+The original port source code is distributed under **GNU GPL v3.0 or later**. See [LICENSE](LICENSE).
+
+The game content belongs to Nitrome and is **not** covered by that license. This repository
+contains no Nitrome files: no SWF, extracted graphics, sound or text. The release builds contain
+the game data converted from the original SWF, for personal use. If Nitrome asks for any of it to
+be removed, it will be removed.
+
+*Mutiny* and all of its artwork, animation, music, sound, text and level design are © Nitrome.
+This is an unofficial fan port. It is not affiliated with or endorsed by Nitrome.
 
 ## Credits
 
@@ -163,15 +175,8 @@ Tools and libraries:
 
 See [THIRD-PARTY-LICENSES](docs/legal/THIRD-PARTY-LICENSES.md) for licenses and notices.
 
-## Use of AI
+<a id="bug-reports"></a>
 
-Everyone has explicit permission to let AI tools and agents access, clone and index this repository. You may provide EstebanPdN’s original code and documentation in this repository to any AI system for context, training or fine-tuning. You may also use AI to adapt and reuse those contributions in new projects, including commercial ones, without asking for further permission. Follow the licenses that apply to the code you use and keep all required notices. This permission excludes game data, game images and other third-party materials.
+## Community and bug reports
 
-## License and legal notice
-
-The original port source code is distributed under **GNU GPL v3.0 or later**. See [LICENSE](LICENSE).
-
-The game content belongs to Nitrome and is **not** covered by that license. This repository
-contains no Nitrome files: no SWF, extracted graphics, sound or text. The release builds contain
-the game data converted from the original SWF, for personal use. If Nitrome asks for any of it to
-be removed, it will be removed.
+[Join the Discord](https://estebanpdn.github.io/discord) for help. [Open an issue](https://github.com/EstebanPdN/mutiny-3ds/issues) with your console, build, level, weapon and steps to reproduce the problem. See the [contribution guide](docs/CONTRIBUTING.md).
